@@ -58,4 +58,4 @@ The output can be loaded to [https://app.diagrams.net](https://app.diagrams.net)
 
 ![image](https://user-images.githubusercontent.com/43318382/209109636-4c7bf611-09b1-437b-bec3-a3dbc6dafc98.png)
 
-Other examples are in the [code](https://github.com/ARS-toscana/draw.ioR).
+Other examples are available [here](https://github.com/ARS-toscana/draw.ioR).
