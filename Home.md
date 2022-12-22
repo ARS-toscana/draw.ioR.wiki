@@ -26,3 +26,36 @@ In the future different structures may be supported
 
 ## Structure of output data
 An XML file which can be save to disk using the command xml2::write_xml()
+
+## Example
+
+This example is [here](https://github.com/ARS-toscana/draw.ioR/tree/main/example1)
+
+Input
+```
+dataset_name,step_producing_this_dataset,input_datasets_for_the_step,folder_where_the_datset_is_stored
+interm_output_1,step_1_1,input1,
+interm_output_2,step_1_2,input1 input2,
+interm_output_3,step_2_1,interm_output_1 interm_output_2,
+output_1,step_3_1,interm_output_2 interm_output_3,
+output_2,step_3_2,interm_output_1 interm_output_3,
+```
+
+Command
+
+```
+# run the function
+test_xml <- create_diagram(
+  path = paste0(thisdir,"/index.csv"), 
+  pages = 1, 
+  arrows_style = c(arrow_style = "circle arrow"), 
+  steps_style = c(cell_style = "circle"), 
+  datamodels_style = c(cell_style = "yellow"), 
+  direction = "TB"
+)
+```
+The output can be loaded to [https://app.diagrams.net](https://app.diagrams.net), and here is the result
+
+![image](https://user-images.githubusercontent.com/43318382/209109636-4c7bf611-09b1-437b-bec3-a3dbc6dafc98.png)
+
+Other examples are in the [code](https://github.com/ARS-toscana/draw.ioR).
